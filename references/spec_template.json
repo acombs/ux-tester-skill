@@ -1,0 +1,62 @@
+{
+  "app_url": "http://localhost:3000",
+  "app_summary": "Replace with a 1-sentence plain-language summary of what this demo does.",
+  "personas": {
+    "first_time_user": {
+      "summary": "Replace with the user's plain-language end-user persona (e.g., new customer trying the app for the first time).",
+      "primary_question": "What does this app do for me and where do I click first?",
+      "jargon_tolerance": "low",
+      "expectations": [
+        "Clear primary action above the fold",
+        "Plain-language labels and immediate feedback on errors"
+      ],
+      "dealbreakers": [
+        "Unexplained acronyms or hidden tooltips required to avoid mistakes",
+        "Silent form failures or unclear next steps"
+      ],
+      "viewport_preset": "desktop",
+      "axes": {
+        "speed_urgency": [0.50, 0.15],
+        "verification_need": [0.65, 0.12],
+        "incumbent_rigidity": [0.25, 0.12]
+      },
+      "stress": 0.15
+    },
+    "power_user": {
+      "summary": "Replace with a second contrasting end-user persona (e.g., daily operator or expert user).",
+      "primary_question": "Can I complete my core workflow quickly with minimal clicks and no friction?",
+      "jargon_tolerance": "high",
+      "expectations": [
+        "Fast navigation, sensible defaults, and keyboard ergonomics",
+        "High information density without repetitive confirmation walls"
+      ],
+      "dealbreakers": [
+        "Multi-step modals blocking routine actions",
+        "Sluggish transitions or dead clicks"
+      ],
+      "viewport_preset": "laptop",
+      "axes": {
+        "speed_urgency": [0.85, 0.10],
+        "verification_need": [0.40, 0.12],
+        "incumbent_rigidity": [0.78, 0.10]
+      },
+      "stress": 0.30
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "primary_happy_path",
+      "kind": "happy_path",
+      "personas": ["first_time_user", "power_user"],
+      "description": "Replace with the core end-to-end user goal to test.",
+      "expected_end_state": "Replace with a concrete, visually verifiable end state that distinguishes completed from wrong_state."
+    },
+    {
+      "task_id": "mistake_and_recovery",
+      "kind": "recovery",
+      "personas": ["first_time_user"],
+      "description": "Replace with a realistic mistake or edge case (e.g., submitting invalid/empty input, cancelling mid-flow, or editing a prior selection).",
+      "expected_end_state": "Clear inline validation or safe rollback without losing user work or triggering console/API errors."
+    }
+  ]
+}

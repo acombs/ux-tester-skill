@@ -1,0 +1,71 @@
+{
+  "_comment": "Calibration reference for translating user-described end-user personas into 3-axis weights and behavioral defaults. Never ask the user for Gaussian numbers—pick the closest archetype(s) and tailor the qualitative persona card to their exact description.",
+  "archetypes": {
+    "first_time_novice": {
+      "when_to_use": "New visitors, onboarding customers, patients, students, non-technical buyers.",
+      "jargon_tolerance": "low",
+      "default_viewport": "desktop",
+      "axes": {
+        "speed_urgency": [0.50, 0.15],
+        "verification_need": [0.65, 0.12],
+        "incumbent_rigidity": [0.25, 0.12]
+      },
+      "stress": 0.15
+    },
+    "mobile_on_the_go": {
+      "when_to_use": "Field workers, commuters, consumers on phones, busy nurses/shoppers.",
+      "jargon_tolerance": "low",
+      "default_viewport": "mobile",
+      "axes": {
+        "speed_urgency": [0.85, 0.10],
+        "verification_need": [0.40, 0.12],
+        "incumbent_rigidity": [0.35, 0.15]
+      },
+      "stress": 0.35
+    },
+    "daily_power_operator": {
+      "when_to_use": "Traders, dispatchers, support agents, developers, repeat daily operators.",
+      "jargon_tolerance": "high",
+      "default_viewport": "laptop",
+      "axes": {
+        "speed_urgency": [0.88, 0.08],
+        "verification_need": [0.38, 0.12],
+        "incumbent_rigidity": [0.80, 0.10]
+      },
+      "stress": 0.30
+    },
+    "skeptical_reviewer_auditor": {
+      "when_to_use": "Risk managers, compliance reviewers, finance/billing admins, legal/security reviewers.",
+      "jargon_tolerance": "high",
+      "default_viewport": "desktop",
+      "axes": {
+        "speed_urgency": [0.25, 0.10],
+        "verification_need": [0.92, 0.06],
+        "incumbent_rigidity": [0.60, 0.12]
+      },
+      "stress": 0.15
+    },
+    "executive_decision_maker": {
+      "when_to_use": "PMs, founders, VPs, clients evaluating a demo who scan summaries above the fold.",
+      "jargon_tolerance": "medium",
+      "default_viewport": "laptop",
+      "axes": {
+        "speed_urgency": [0.75, 0.10],
+        "verification_need": [0.62, 0.12],
+        "incumbent_rigidity": [0.55, 0.15]
+      },
+      "stress": 0.20
+    },
+    "accessibility_cautious": {
+      "when_to_use": "Older adults, cautious users afraid of breaking state or making irreversible actions.",
+      "jargon_tolerance": "low",
+      "default_viewport": "desktop",
+      "axes": {
+        "speed_urgency": [0.25, 0.10],
+        "verification_need": [0.88, 0.08],
+        "incumbent_rigidity": [0.65, 0.12]
+      },
+      "stress": 0.25
+    }
+  }
+}
